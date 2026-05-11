@@ -186,7 +186,7 @@ type ProviderConfig struct {
 	APIBase     string `json:"api_base" env:"FASTERCLAW_PROVIDERS_{{.Name}}_API_BASE"`
 	Proxy       string `json:"proxy,omitempty" env:"FASTERCLAW_PROVIDERS_{{.Name}}_PROXY"`
 	AuthMethod  string `json:"auth_method,omitempty" env:"FASTERCLAW_PROVIDERS_{{.Name}}_AUTH_METHOD"`
-	ConnectMode string `json:"connect_mode,omitempty" env:"FASTERCLAW_PROVIDERS_{{.Name}}_CONNECT_MODE"` //only for Github Copilot, `stdio` or `grpc`
+	ConnectMode string `json:"connect_mode,omitempty" env:"FASTERCLAW_PROVIDERS_{{.Name}}_CONNECT_MODE"` //only for GitHub Copilot, `stdio` or `grpc`
 }
 
 type GatewayConfig struct {
